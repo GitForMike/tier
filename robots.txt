@@ -1,9 +1,0 @@
-# *
-User-agent: *
-Allow: /
-
-# Host
-Host: https://mike.hndblog.com/tier
-
-# Sitemaps
-Sitemap: https://mike.hndblog.com/tier/sitemap.xml
